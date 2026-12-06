@@ -18,7 +18,7 @@ PIVX is in a death spiral, and its own issuance rules are feeding it. PIV traded
 
 The treasury takes more new coins than masternodes or stakers. Identified core developers received about a quarter of its last twelve payouts, about $109,000 at payout prices. The dilution costs holders far more than anything the treasury has delivered.
 
-What remains is still worth saving. A proof-of-stake network with about 3,300 masternodes, cold staking and a live Sapling pool is very hard to rebuild from nothing. That value shows only if issuance falls hard and development speeds up, and with a budget worth under $10,000 a month, AI-assisted work is the realistic way to do more.
+What remains is still worth saving. A proof-of-stake network with about 3,300 masternodes, cold staking and a live Sapling pool is very hard to rebuild from nothing. Its coins were spread over ten years by mining and staking, not sold in an ICO, and demand for privacy is growing as AI makes surveillance cheaper. That value shows only if issuance falls hard and development speeds up, and with a budget worth under $10,000 a month, AI-assisted work is the realistic way to do more.
 
 ## Market
 
@@ -39,7 +39,7 @@ PIV traded at $0.0214 on 6 December 2026, which values the whole network at $2.3
 Sources: [CoinGecko](https://www.coingecko.com/en/coins/pivx) and [CoinMarketCap](https://coinmarketcap.com/currencies/pivx/), 6 Dec 2026, 18:11–18:17 UTC; changes are from CoinMarketCap daily closes to 5 Dec 2026.
 
 - **The fall is PIVX's own.** Over the same three years Zcash rose 26-fold and Monero 44%, and Dash lost 16%. Even Firo, which Binance delisted in April 2025 and which also pays a development fund from its block reward, lost less than PIVX.
-- **Every rally since March 2024 peaked lower.** Weekly closes topped out at $0.49 in March 2024, $0.36 in December 2024, $0.28 in November 2025 and $0.05 in October 2026, and each fall went below the last low.
+- **Every rally since March 2024 peaked lower.** Weekly closes topped out at $0.49 in March 2024, $0.36 in December 2024, $0.28 in November 2025 and $0.05 in October 2026. Until August 2026 each fall went below the last low; in November 2026 weekly closes bottomed at $0.015, above the August low.
 
 ## Exchange access
 
@@ -219,7 +219,23 @@ The decline also feeds itself:
 4. Exchanges review volume and liquidity, and leave. Binance gave its periodic review as the reason when it delisted PIV in August 2026.
 5. Contributors stop asking for pay they cannot sell, development slows, and holders have less reason to stay.
 
-**Without change, the death spiral will continue.** Nothing in today's rules, budget or development pace breaks this loop, and the price shows no floor: since March 2024 every rally has peaked lower and every fall has gone below the last low.
+**Without change, the death spiral will continue.** Nothing in today's rules, budget or development pace breaks this loop. Since March 2024 every rally has peaked lower, and until August 2026 every fall went below the last low.
+
+## What works in PIVX's favour
+
+Not everything runs against PIVX. It has a fairly launched network and a community that has stayed, one headwind has passed, and demand for what it offers is growing.
+
+- **Ten years of fair distribution.** PIVX had no ICO and no allocation for investors. Apart from 60,001 PIV created at block 1 to run its first six masternodes, about 0.06% of today's supply, its rules have paid new coins only to miners, stakers, masternodes and the budget proposals that masternodes vote for.
+- **The community has held on.** About 3,300 masternodes still run, with 33 million PIV, about 31% of all coins, locked as their collateral after a fall of more than 99% from the 2018 peak.
+- **Binance's exit is behind it.** Binance removed the PIVX/BTC pair in February 2026, ended margin trading and loans in April, added a Monitoring Tag in June and ended spot trading on 17 August. In the two weeks after its notice of 3 August, PIV fell 72%, to $0.0092. That sequence is finished: Binance no longer lists PIV, so its order book, margin loans and listing reviews no longer bear on the price. PIV now trades at $0.0214, more than twice its August low, and no weekly close since mid-August has been below $0.014.
+- **Privacy is now highly relevant.** Over three years Zcash rose 26-fold, to $14.2 billion, and Monero rose 44%. About 29% of all ZEC is now shielded, and a spot Zcash ETF has traded on NYSE Arca since 25 August 2026. The technology is moving as fast: Zcash opened its Ironwood pool in July 2026, Monero is testing FCMP++, and Zcash's Zashi wallet swaps in and out of shielded ZEC with no exchange account. That work is open source, and PIVX built SHIELD from Zcash's code once before.
+- **AI makes mass surveillance cheap, and privacy worth more.** Analysis firms already link blockchain addresses to the people behind them, and AI lowers the cost of doing that at scale. A public ledger keeps every payment forever, so each advance in analysis reaches back over the whole history. The cheaper watching becomes, the more a payment that cannot be watched is worth.
+- **AI agents need money that is permissionless and private.** An AI agent cannot open a bank account. Open standards such as Coinbase's x402, launched in May 2025 and run since July 2026 by the x402 Foundation at the Linux Foundation, let agents pay for web services themselves, mostly in USDC on Base. On a transparent chain every such payment is public: anyone can see what an agent buys, from whom and how often, and through it what its owner is doing. x402 is not tied to one chain, and PIVX Labs already ships a command-line kit for AI agents, at version 0.x.
+- **AI can accelerate development.** AI tools can now write, test and review code, which lets a small team do much more. An AI-assisted audit found the Orchard counterfeiting flaw in Zcash in 2026. With one maintainer merging almost everything and a treasury worth under $10,000 a month, AI-assisted work is PIVX's realistic way to move faster.
+
+None of this reverses the decline by itself. The demand PIVX was built for is growing; what is missing is a PIVX that can meet it.
+
+Sources: the block-1 premine in [`GetBlockValue`](https://github.com/PIVX-Project/PIVX/blob/master/src/validation.cpp); [Decrypt](https://decrypt.co/376420/grayscale-launches-zcash-etf-following-critical-privacy-flaw-that-rocked-the-cryptocurrency) on the Zcash ETF; Coinbase's [x402 announcement](https://www.coinbase.com/developer-platform/discover/launches/x402) and the Linux Foundation's [x402 Foundation launch](https://www.linuxfoundation.org/press/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications). Binance, Zcash, Monero and masternode figures are from the other sections.
 
 ## What would change the picture
 
