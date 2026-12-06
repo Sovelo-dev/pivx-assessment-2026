@@ -7,8 +7,9 @@
 PIVX is in a death spiral, and its own issuance rules are feeding it. PIV traded at $0.0214 on 6 December 2026, down 87% in a year, 92% from its November 2025 high and more than 99.8% from its 2018 peak. It closed at about $0.29 on 22 January 2023, the day v5.5 raised the treasury from 1 PIV to 10 per block, so it is now 93% lower. The whole network is valued at $2.3 million.
 
 - **The treasury is the largest taker of new coins.** The chain mints up to 20 PIV a block, about 9.7% of supply a year at the cap. Half goes to the treasury, more than masternodes (6 PIV) or stakers (4 PIV) get. Since January 2023 it has paid out 17.7 million new PIV, 16% of all PIV in existence.
+- **Masternode operators cannot outpace inflation.** A masternode earns about 9.5% a year on its collateral while supply grows up to 9.7%, so operators fall behind even before paying for a server. Without the treasury's 10 PIV a block, supply would grow 4.8% a year and the same masternode would stay about 4.6 points ahead.
 - **The treasury buys little that can be checked.** Of 5.16 million PIV paid in the twelve cycles to September 2026, identified core-developer pay was about a quarter. Market making, business development, marketing and ambassadors took over a third, and about a third went to addresses no published proposal names.
-- **Development has stalled.** The last stable release, 5.6.1, shipped in February 2024. Version 6.0 exists only as a testnet alpha. The core repository took 24 commits from 4 authors in 2026.
+- **Development has stalled.** The last stable release, 5.6.1, shipped in February 2024. Version 6.0 exists only as a testnet alpha. The core repository took 24 commits from 4 authors in 2026, against 2,641 in 2020.
 - **The road to buyers is closing.** Binance delisted PIV on 17 August 2026. MEXC, which now carries 86% of the remaining volume, loses access to US financial institutions on 9 January 2027.
 - **The privacy technology is a generation behind.** SHIELD is Zcash's 2018 Sapling design, which Zcash now treats as legacy. Staking and masternodes cannot use it, an exchange address cannot be paid from it, and none of PIVX's cryptography would survive a large quantum computer.
 - **The DAO does not control the code.** PIVX presents itself as a DAO, but a core developer has written on Discord that the masternode vote does not matter for an inflation change, because that is core code, and that he would not implement something he did not personally want.
@@ -78,8 +79,9 @@ Sources: [`GetBlockValue` and `GetMasternodePayment`](https://github.com/PIVX-Pr
 - **The 2023 upgrade made the treasury the biggest recipient.** v5.5 took effect at block 3,715,200 on 22 January 2023, when PIV closed at about $0.29. It doubled the block value from 5 to 10 PIV and raised the treasury from 20% of the block value to 100% of it. The code comment reads "100% of block reward after V5.5 upgrade".
 - **Shares of new coins flipped.** The treasury went from a sixth to a half. Masternodes fell from a half to 30%, and stakers from a third to 20%.
 - **The cap is the real figure.** Budget that no proposal claims is never minted, but proposals claim it almost every month. In the twelve cycles to September 2026, 99.5% of the cap was paid out.
-- **Even masternodes barely keep their share.** A masternode earns about 950 PIV a year, 9.5% on its 10,000 PIV collateral, while supply grows up to 9.7%. A holder who does not stake loses up to 9.7% of their share of the network every year.
+- **Masternodes cannot outpace inflation.** A masternode earns about 950 PIV a year, 9.5% on its 10,000 PIV collateral, while supply grows up to 9.7%, so its share of the network shrinks even before it pays for a server. The treasury makes the difference: without its 10 PIV a block, supply would grow 4.8% a year and the same masternode would stay about 4.6 points ahead. A holder who does not stake loses up to 9.7% of their share of the network every year.
 - **In dollars the rewards are tiny.** At $0.0215 a masternode's 950 PIV is worth about $20 a year, less than a basic server costs. Every recipient is paid in a coin that must be sold to cover dollar costs.
+- **The proposed cut is a halving of the old rule.** EMISSION-1-1.5-0.5 pays stakers 1 PIV a block, masternodes 1.5 and the treasury at most 0.5: exactly half of each share before v5.5 (2, 3 and 1), keeping the old split of a third, a half and a sixth. PIVX's block reward fell in steps from 250 PIV at launch to 4.5, then held at about 5 PIV until v5.5 doubled it in 2023. The proposal reverses that doubling and continues the original schedule's direction, toward fewer new coins.
 
 No comparable coin gives its treasury so much. Firo's funds take a quarter of new coins, Zcash's and Dash's a fifth, Decred's a tenth, and Monero has no fund at all.
 
@@ -96,7 +98,7 @@ Sources: [ZIP 1015](https://zips.z.cash/zip-1015) and [ZIP 1016](https://zips.z.
 
 ## Treasury
 
-Since January 2023 the treasury has minted 17.7 million PIV, 16% of all the PIV that exists today, worth $3.3 million on the days it was paid. Since late 2023 almost every monthly payout has come within a few percent of the 432,000 PIV cap.
+Since January 2023 the treasury has minted 17.7 million PIV, 16% of all the PIV that exists today, worth $3.3 million on the days it was paid. Since late 2023 almost every monthly payout has come within a few percent of the 432,000 PIV cap. Masternode collateral is about 31% of all PIV, so masternode operators carry about a third of that dilution, and it is what keeps their 9.5% a year below the rate at which supply grows.
 
 ![Treasury payouts in PIV and in dollars, and core commits, by year, 2019 to 2026](images/treasury-by-year.png)
 
@@ -129,7 +131,27 @@ The superblock due on 7 December 2026 (block 5,702,400) is set to pay 410,049 PI
 
 ## Development
 
-PIVX Core has not shipped a stable release since February 2024, and nothing landed on its main branch for ten months, from 23 August 2025 to 18 June 2026. Commits to the core repository fell from 2,326 in 2021 to 24 in 2026 (to 25 November), and since December 2025 they come from three people.
+PIVX Core has not shipped a stable release since February 2024, and nothing landed on its main branch for ten months, from 23 August 2025 to 18 June 2026. Commits to the core repository fell from 2,326 in 2021 to 24 in 2026 (to 6 December), and since December 2025 they come from three people.
+
+Commits peaked at 2,641 in 2020 and have fallen in five of the six years since, to 24 in 2026, 99% fewer. The busiest years came under the old treasury of 1 PIV a block. Since v5.5 raised it to 10 PIV a block in 2023, the treasury has paid out about ten times as many PIV a year, and commits went from 155 to 196, 60 and 24.
+
+| Year | Commits | Change on the year before | Treasury paid, PIV |
+| --- | --: | --: | --: |
+| 2016 | 258 | — | not read |
+| 2017 | 735 | +185% | not read |
+| 2018 | 418 | −43% | not read |
+| 2019 | 1,417 | +239% | 471,000 (from March) |
+| 2020 | 2,641 | +86% | 514,000 |
+| 2021 | 2,326 | −12% | 517,000 |
+| 2022 | 259 | −89% | 468,000 |
+| 2023 | 155 | −40% | 3.64 million |
+| 2024 | 196 | +26% | 4.68 million |
+| 2025 | 60 | −69% | 4.69 million |
+| **2026** | **24** | **−60%** | **4.75 million** (to November) |
+
+Sources: non-merge commits on master by committer year, in a clone at `db1d3bc8c`, still the tip of master on 6 December 2026; earlier commits in the repository come from Bitcoin and Dash. Treasury payouts were read block by block as described under Treasury; payouts before March 2019 were not read.
+
+**The last twelve months.** From 6 December 2025 to 6 December 2026 the core repository took 24 commits, all made between 18 June and 8 November 2026. The twelve months before that brought 60, and from 2019 to 2021 it averaged 118 to 220 commits a month.
 
 | Date | Release | What it brought |
 | --- | --- | --- |
@@ -207,7 +229,7 @@ The case for trying is the network itself: ten years of proof of stake, about 3,
 
 | Change | What it fixes | What it costs or risks |
 | --- | --- | --- |
-| **Cut issuance from 20 to 3 PIV a block** (EMISSION-1-1.5-0.5) | Supply growth falls from 9.7% to 1.5% a year, below every peer but Monero. The treasury stops minting up to 432,000 PIV a month for its recipients to sell | The treasury falls to at most 21,600 PIV a month, about $460 today, which pays nobody until the price recovers. It needs a network upgrade that the maintainers control: two project members have NACKed the code, and a core developer has said the vote will not decide it |
+| **Cut issuance from 20 to 3 PIV a block** (EMISSION-1-1.5-0.5, half the rule before v5.5) | Supply growth falls from 9.7% to 1.5% a year, below every peer but Monero. Masternodes would earn about 2.4% a year against that 1.5%, ahead of inflation again. The treasury stops minting up to 432,000 PIV a month for its recipients to sell | The treasury falls to at most 21,600 PIV a month, about $460 today, which pays nobody until the price recovers. It needs a network upgrade that the maintainers control: two project members have NACKed the code, and a core developer has said the vote will not decide it |
 | **Pay for results** | Proposals priced in dollars and paid on delivered milestones, with every address named, would end the untraceable third and the asks that rise as the price falls | Fewer proposals pass, and some contributors leave |
 | **Use AI to write, test and audit code** | Fixes, tests and audits get far cheaper. An AI-assisted audit found the Orchard counterfeiting flaw in Zcash in 2026, and PIVX Labs already ships a kit for AI agents. A cheap first step is an AI-assisted audit of PIVX's own Sapling code | Review stays the bottleneck: one maintainer merges almost everything, and consensus code needs more review, not less. AI also makes attacks cheaper for everyone |
 | **Ramps and bridges outside the big exchanges** | Atomic swaps, a bridge or a decentralized pool would let PIV be bought and sold without MEXC, ideally straight into and out of SHIELD, before the US order takes effect | Costs money a shrinking treasury lacks, and bridges are a favourite target for thieves; the one pool proposal failed by 220 votes to 1,609 |
